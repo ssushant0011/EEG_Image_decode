@@ -41,7 +41,7 @@ evdev==1.6.1
 fairscale==0.4.4
 filelock==3.13.1
 Flask==3.0.0
-fonttools==4.43.0
+fonttools==4.60.2
 formulaic==0.5.2
 fqdn==0.4.0
 fsspec==2023.12.2
